@@ -1,4 +1,5 @@
 This repository contains an excel file with measurements about 3 types of fish and a screenshot of said excel file. 
+The excel file can be downloaded if you wish to see the entire file.
 
 
 
