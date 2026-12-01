@@ -1,4 +1,4 @@
-This repository contains an excel file containing measurements about 3 types of fish and a screenshot of said excel file. 
+This repository contains an excel file with measurements about 3 types of fish and a screenshot of said excel file. 
 
 
 
